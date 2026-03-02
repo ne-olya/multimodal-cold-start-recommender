@@ -1,0 +1,4 @@
+user_id,item_id,event,weight,timestamp
+u001,p001,view,1,2025-01-10T10:00:00Z
+u001,p002,purchase,4,2025-01-11T10:00:00Z
+

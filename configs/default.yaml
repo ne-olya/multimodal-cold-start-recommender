@@ -1,0 +1,17 @@
+seed: 42
+catalog: data/items.csv
+interactions: data/interactions.csv
+output: artifacts/default
+model:
+  clip: ViT-B-32
+  weights: laion2b_s34b_b79k
+fusion:
+  image: 0.45
+  text: 0.40
+  category: 0.15
+ranking:
+  history_limit: 20
+  top_k: 10
+  exclude_seen: true
+  diversity_lambda: 0.15
+

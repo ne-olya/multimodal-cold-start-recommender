@@ -1,0 +1,4 @@
+item_id,title,description,category,image_path,is_new
+p001,Белые кеды,Лёгкие повседневные кеды,shoes,data/images/p001.jpg,false
+p002,Чёрные кроссовки,Спортивная обувь для бега,shoes,data/images/p002.jpg,true
+
