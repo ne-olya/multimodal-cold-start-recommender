@@ -1,0 +1,13 @@
+filters:
+  require_in_stock: true
+  exclude_adult_restricted: true
+  exclude_seen_days: 14
+reranking:
+  max_items_per_brand: 2
+  max_items_per_category: 4
+  minimum_new_items: 2
+  diversity_lambda: 0.15
+fallbacks:
+  empty_history: category_popular
+  insufficient_candidates: global_popular
+

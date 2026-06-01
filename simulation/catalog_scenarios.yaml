@@ -1,0 +1,14 @@
+scenarios:
+  normal_launch:
+    new_item_share: 0.05
+    missing_image_share: 0.01
+    missing_description_share: 0.03
+  seasonal_drop:
+    new_item_share: 0.30
+    missing_image_share: 0.02
+    missing_description_share: 0.08
+  degraded_feed:
+    new_item_share: 0.10
+    missing_image_share: 0.20
+    missing_description_share: 0.25
+
